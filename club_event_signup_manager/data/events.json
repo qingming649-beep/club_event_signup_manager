@@ -1,0 +1,26 @@
+[
+  {
+    "id": "9983bf8e",
+    "name": "测试活动",
+    "time": "2026-06-01 10:00:00",
+    "location": "测试地点",
+    "max_participants": 10,
+    "current_participants": 1
+  },
+  {
+    "id": "b07183f5",
+    "name": "小型活动",
+    "time": "2026-06-01 10:00:00",
+    "location": "小会议室",
+    "max_participants": 2,
+    "current_participants": 2
+  },
+  {
+    "id": "b5475e2a",
+    "name": "测试活动",
+    "time": "2026-06-01 10:00:00",
+    "location": "测试地点",
+    "max_participants": 5,
+    "current_participants": 0
+  }
+]

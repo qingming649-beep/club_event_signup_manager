@@ -1,0 +1,27 @@
+[
+  {
+    "id": "db824610",
+    "name": "测试学生",
+    "student_id": "TEST001"
+  },
+  {
+    "id": "29f79c26",
+    "name": "学生1",
+    "student_id": "STU001"
+  },
+  {
+    "id": "79702939",
+    "name": "学生2",
+    "student_id": "STU002"
+  },
+  {
+    "id": "e556c57a",
+    "name": "学生3",
+    "student_id": "STU003"
+  },
+  {
+    "id": "f85a4947",
+    "name": "测试学生",
+    "student_id": "TEST001"
+  }
+]

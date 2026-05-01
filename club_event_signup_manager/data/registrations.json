@@ -1,0 +1,20 @@
+[
+  {
+    "id": "51f49fce",
+    "event_id": "9983bf8e",
+    "student_id": "TEST001",
+    "registered_at": "2026-05-01 18:49:19"
+  },
+  {
+    "id": "71738ce1",
+    "event_id": "b07183f5",
+    "student_id": "STU001",
+    "registered_at": "2026-05-01 18:49:19"
+  },
+  {
+    "id": "65a8486b",
+    "event_id": "b07183f5",
+    "student_id": "STU002",
+    "registered_at": "2026-05-01 18:49:19"
+  }
+]
